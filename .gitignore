@@ -1,0 +1,8 @@
+/out/
+/.temp/
+/.local/
+__pycache__/
+*.pyc
+*.dll
+*.exe
+*.zip

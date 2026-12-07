@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 2,
+  "id": "local.egg-cleaner",
+  "name": "Egg Cleaner",
+  "description": "Manually review and remove selected plain inventory eggs through the native request, with protection and response verification",
+  "author": "Local",
+  "license": "AGPL-3.0-only",
+  "version": "0.1.1",
+  "entry": "plugin.dll",
+  "api": {"major": 1, "minMinor": 0, "maxMinor": 0},
+  "games": ["ap"],
+  "builds": ["ap-*"],
+  "loadPhase": "game-ready",
+  "services": [
+    {"id": "cabbird.core", "minVersion": 1},
+    {"id": "cabbird.ui", "minVersion": 1},
+    {"id": "cabbird.window", "minVersion": 1},
+    {"id": "cabbird.localization", "minVersion": 1},
+    {"id": "cabbird.json", "minVersion": 1},
+    {"id": "cabbird.unity.il2cpp", "minVersion": 1}
+  ],
+  "capabilities": ["ui", "ui-window", "json", "unity-il2cpp", "memory-read"]
+}
