@@ -4,7 +4,7 @@
 
 **[下载安装包](https://github.com/wuyaomin248-stack/EggCleaner/releases/latest) · [零基础教程](docs/QUICKSTART.zh-CN.md) · [免责声明](DISCLAIMER.md)**
 
-> 仅在 官服官方客户端进行过加载和背包读取验证，其他客户端尚未测试，需要自行适配，不保证直接兼容。删除不可恢复，请逐颗核对。
+> 仅在官服官方客户端进行过加载和背包读取验证，其他客户端尚未测试，需要自行适配，不保证直接兼容。删除不可恢复，请逐颗核对。
 
 ## 怎么用
 
